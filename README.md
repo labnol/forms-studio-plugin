@@ -1,6 +1,6 @@
 # Forms Studio
 
-Create, edit, test and publish [Forms Studio](https://forms.studio) forms from Claude, ChatGPT, Grok Build (formerly Cursor) or Antigravity. Responses are saved to your own Google Sheet, and file uploads, voice notes and signatures to your own Google Drive.
+Create, edit, test and publish [Forms Studio](https://forms.studio) forms from Claude. Responses are saved to your own Google Sheet, and file uploads, voice notes and signatures to your own Google Drive.
 
 ## What you can ask
 
@@ -41,35 +41,7 @@ The plugin connects to the Forms Studio server at `https://mcp.forms.studio`. Yo
 
 ## Install
 
-### Claude Code
-
-```bash
-claude plugin install forms-studio --marketplace labnol/forms-studio-plugin
-```
-
-Then type `/mcp` in Claude Code, select `forms-studio` and sign in.
-
-### Codex
-
-```bash
-codex plugin marketplace add labnol/forms-studio-plugin
-codex plugin add forms-studio@forms-studio
-codex mcp login forms-studio
-```
-
-The last command opens your browser to sign in.
-
-### Antigravity
-
-```bash
-agy plugin install https://github.com/labnol/forms-studio-plugin
-```
-
-Then type `/plugin` in Antigravity CLI, expand `forms-studio` under **Installed** and choose **Sign in**.
-
-### Other apps
-
-To connect Claude, ChatGPT, Grok Build, VS Code or another app, follow the [setup guide](https://forms.studio/mcp/clients). It connects the Forms Studio server without the skills above.
+Add Forms Studio from the plugin directory in Claude, then sign in with your Google account when Claude asks. There is no API key.
 
 ## Help
 
