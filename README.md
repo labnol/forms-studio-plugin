@@ -52,3 +52,7 @@ To connect another app, see the [setup guide](https://forms.studio/mcp/clients).
 ## Help
 
 [Support](https://forms.studio/support.html) · [Privacy policy](https://forms.studio/privacy.html) · [Terms](https://forms.studio/terms.html)
+
+## License
+
+Code is [MIT licensed](LICENSE). The Forms Studio name and logo are trademarks of Digital Inspiration and are not covered by the license.
