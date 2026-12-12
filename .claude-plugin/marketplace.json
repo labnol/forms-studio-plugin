@@ -1,0 +1,12 @@
+{
+  "name": "forms-studio",
+  "description": "Create, edit, test and publish Forms Studio forms",
+  "owner": { "name": "Digital Inspiration", "url": "https://digitalinspiration.com" },
+  "plugins": [
+    {
+      "name": "forms-studio",
+      "source": "./",
+      "description": "Create, edit and publish online forms. Responses are saved to your Google Sheet, and file uploads, voice notes and signatures to your Google Drive."
+    }
+  ]
+}
