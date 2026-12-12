@@ -41,13 +41,37 @@ The plugin cannot read responses, delete forms, or change a form's theme and ema
 
 The plugin connects to the Forms Studio server at `https://mcp.forms.studio`. You sign in with your Forms Studio account the first time you use it.
 
-## Install in Antigravity
+## Install
+
+### Claude Code
+
+```bash
+claude plugin install forms-studio --marketplace labnol/forms-studio-plugin
+```
+
+Then type `/mcp` in Claude Code, select `forms-studio` and sign in.
+
+### Codex
+
+```bash
+codex plugin marketplace add labnol/forms-studio-plugin
+codex plugin add forms-studio@forms-studio
+codex mcp login forms-studio
+```
+
+The last command opens your browser to sign in.
+
+### Antigravity
 
 ```bash
 agy plugin install https://github.com/labnol/forms-studio-plugin
 ```
 
-To connect another app, see the [setup guide](https://forms.studio/mcp/clients).
+Then type `/plugin` in Antigravity CLI, expand `forms-studio` under **Installed** and choose **Sign in**.
+
+### Other apps
+
+To connect Claude, ChatGPT, Grok Build, VS Code or another app, follow the [setup guide](https://forms.studio/mcp/clients). It connects the Forms Studio server without the skills above.
 
 ## Help
 
