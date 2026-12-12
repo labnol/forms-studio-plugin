@@ -1,3 +1,5 @@
+<img src="assets/logo.png" width="80" alt="">
+
 # Forms Studio
 
 Create, edit, test and publish [Forms Studio](https://forms.studio) forms from Claude, ChatGPT, Grok Build (formerly Cursor) or Antigravity. Responses are saved to your own Google Sheet, and file uploads, voice notes and signatures to your own Google Drive.
