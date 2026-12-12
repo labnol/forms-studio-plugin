@@ -4,7 +4,7 @@
   "displayName": "Forms Studio",
   "version": "1.0.0",
   "description": "Create, edit and publish online forms. Responses are saved to your Google Sheet, and file uploads, voice notes and signatures to your Google Drive.",
-  "logo": "assets/logo.png",
+  "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Create a job application form with a resume upload and a signature",
     "Create a feedback form that asks what went wrong when the rating is low",

@@ -8,7 +8,7 @@
   "repository": "https://github.com/labnol/forms-studio-plugin",
   "license": "MIT",
   "keywords": ["forms", "surveys", "quizzes", "google-sheets"],
-  "icon": "./assets/logo.png",
+  "icon": "./assets/logo.svg",
   "documentationUrl": "https://forms.studio/mcp/clients",
   "supportUrl": "https://forms.studio/support.html",
   "privacyPolicyUrl": "https://forms.studio/privacy.html",

@@ -26,8 +26,8 @@
           "Create a feedback form that asks what went wrong when the rating is low",
           "List my forms and show me which ones are published"
         ],
-        "composerIcon": "./assets/logo.png",
-        "logo": "./assets/logo.png"
+        "composerIcon": "./assets/logo.svg",
+        "logo": "./assets/logo.svg"
       }
     }
   }
