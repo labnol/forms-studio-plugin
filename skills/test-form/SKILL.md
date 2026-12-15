@@ -14,11 +14,14 @@ description: >-
 2. Work out the cases that matter:
    - For each logic rule, one set of answers that triggers it and one that does not.
    - One complete, valid set of answers.
-   - One set with a required answer missing, and one just outside each limit (length, number, date).
+   - One set for each mistake: a required answer missing, or a value just outside a limit (length, number, date). Put only one mistake in each set, because the run stops at the first page with an error and does not report errors on later pages.
 3. Run `test_form` for each case. Key the answers by question ID, use choice IDs, and send an array for a question that takes several choices.
-4. Compare the visible questions, page path and errors with what the form should do.
+4. Compare the result with what the form should do:
+   - `path` lists the pages a person would go through. `visiblePages` also lists pages that a jump skipped, so use it only to see which questions are shown on the pages in `path`.
+   - `canComplete` says whether the answers reach the end. If not, `blockedAt` is the page that stopped them, and `errors` says why.
+   - `unusedAnswerIds` lists answers to questions the run never asked, because they were hidden, skipped or after the page that stopped it.
 
-Also read the questions as a person filling in the form would. Look for unclear wording, overlapping choices, a missing "none" or "other" choice, and questions nobody can reach.
+Also read the questions as a person filling in the form would. Look for unclear wording, overlapping choices, a missing "none" or "other" choice, and questions nobody can reach. Check that a question that triggers a page jump is alone on its page, because the jump skips the others there, even required ones, and the test still passes.
 
 Report what failed first, with the answers that cause it, then what passed. Suggest a fix for each problem, and change the form only if the user asked you to.
 
