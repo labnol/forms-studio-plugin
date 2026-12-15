@@ -39,7 +39,7 @@ Show the user that list. Retry with `confirmDestructiveEdit` only after they agr
 - Use `set_form_status` to publish or take a form offline, only when the user asks. A form that is offline stops collecting responses.
 - The public link and embed code exist only while the form is published. If the user wants to share a form that is offline, ask whether to publish it.
 - Use `restore_form` to undo an edit, with the `undoVersion` from `get_form` as `restoreVersion`. Do a `dryRun` first and show the user what would change, unless you made that edit in this conversation and the form still has the version from its receipt.
-- A `restore/later-changes` warning means the undo would also remove changes made after that edit, such as in the web editor. Go ahead only if the user agrees to lose those too.
+- A `restore/later-changes` warning means the undo would also remove changes made after that edit, such as in the web editor. Offer to reverse only that edit with `edit_form` instead, which keeps the later changes. Go ahead with the undo only if the user agrees to lose those too.
 - After an undo, `undoVersion` points to the form before that undo, so using it again brings the change back. To go back further, use the `previousVersion` from an earlier `edit_form` receipt.
 
 An undo restores the whole form content, including the title and thank-you message. Responses, theme, email notifications and whether the form is published stay as they are.
