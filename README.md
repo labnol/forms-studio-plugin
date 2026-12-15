@@ -37,7 +37,7 @@ The plugin cannot read responses, delete forms, or change a form's theme and ema
 | `edit-form` | Changes, publishes or restores a form |
 | `test-form` | Checks logic and validation with sample answers |
 
-The plugin connects to the Forms Studio server at `https://mcp.forms.studio`. You sign in with your Forms Studio account the first time you use it.
+The plugin connects to the Forms Studio server at `https://mcp.forms.studio`. You sign in with your Google account the first time you use it.
 
 ## Install
 
