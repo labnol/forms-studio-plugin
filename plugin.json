@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forms-studio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Create, edit and publish online forms. Responses are saved to your Google Sheet, and file uploads, voice notes and signatures to your Google Drive.",
   "author": { "name": "Digital Inspiration", "url": "https://digitalinspiration.com" },
   "homepage": "https://forms.studio",

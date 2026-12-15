@@ -34,6 +34,8 @@ Pick the most specific question type, because it decides how answers are checked
 - Use `allowOther` instead of adding your own "Other" choice.
 - Put a short form on one page. Split more than about eight questions into titled pages.
 - In a logic condition on a choice question, `value` is the choice's `id`, not its label.
+- A question can have only one show or hide rule. Combine several conditions in that rule with `any` or `all`.
+- Put a question that triggers a page jump on a page of its own. The jump happens as soon as it is answered and skips the rest of its page, even required questions.
 
 ## 2. Create it
 
@@ -41,7 +43,7 @@ Call `create_form` with a new `requestId` and leave `publish` off unless the use
 
 If the call times out, look it up with `get_creation_status` and the same `requestId`. Creating again can leave a duplicate form.
 
-Fix any `warnings` in the result. If the form has logic, check it as described in the test-form skill.
+Fix any `warnings` in the result. The exception is `sheet/not-linked`, which an edit cannot fix: tell the user that the Google Sheet could not be linked. If the form has logic, check it as described in the test-form skill.
 
 ## 3. Hand it over
 
@@ -49,4 +51,4 @@ Give the user the preview and editor links exactly as returned, list any questio
 
 If they ask where responses go: answers are saved to their own Google Sheet, which is created when the form is first published. File uploads, voice notes and signatures are saved to their own Google Drive.
 
-Theme and email notifications are set in the editor, so point there if the user asks for them.
+Theme, email notifications, a closing date and a response limit are set in the editor, so point there if the user asks for them.
