@@ -1,7 +1,7 @@
 {
   "name": "forms-studio",
   "displayName": "Forms Studio",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Create, edit and publish online forms. Responses are saved to your Google Sheet, and file uploads, voice notes and signatures to your Google Drive.",
   "author": { "name": "Digital Inspiration", "url": "https://digitalinspiration.com" },
   "homepage": "https://forms.studio",
