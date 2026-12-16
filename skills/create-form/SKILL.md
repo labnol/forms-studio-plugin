@@ -37,6 +37,21 @@ Pick the most specific question type, because it decides how answers are checked
 - A question can have only one show or hide rule. Combine several conditions in that rule with `any` or `all`.
 - Put a question that triggers a page jump on a page of its own. The jump happens as soon as it is answered and skips the rest of its page, even required questions.
 
+### Wording
+
+Keep the wording the user gives you. Otherwise leave out any text that repeats what is already on screen.
+
+| Text | When to include it |
+| :-- | :-- |
+| Question `label` | Always, in 1–4 words such as "Full name". It is also the column name in the Google Sheet. Write a full question only for opinion, rating and quiz questions, such as "How likely are you to recommend us?" |
+| Question `helpText` | Only for something the label does not say: why you ask, a rule, or where to find the answer. Never "Please enter your full name" |
+| `placeholder` | Only as a sample answer when the format is not obvious, such as "e.g. FS-10294". It disappears as people type, so anything they must know goes in `helpText` |
+| Form description | Only when it tells people something useful, such as a deadline or what to have ready. Never "Please fill out this form" |
+| Page title | Only when the form has several pages, in 1–3 words |
+| Page description | Only when it applies to every question on the page |
+
+Write all of these as plain text: HTML or Markdown would show up as typed. Only an `html` block takes HTML, so use one for a notice that needs a list, a link or bold text.
+
 ## 2. Create it
 
 Call `create_form` with a new `requestId` and leave `publish` off unless the user asked for the form to go online. To start from a form they already have, use `copy_form`.
