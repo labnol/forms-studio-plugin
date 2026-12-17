@@ -69,7 +69,7 @@ Then type `/plugin` in Antigravity CLI, expand `forms-studio` under **Installed*
 
 ### Other apps
 
-To connect Claude, ChatGPT, Grok Build, VS Code or another app, follow the [setup guide](https://forms.studio/mcp/clients). It connects the Forms Studio server without the skills above.
+To connect Claude, ChatGPT, Grok Build, VS Code or another app, follow the [setup guide](https://forms.studio/mcp/clients). In Claude, the guide installs this plugin. In the other apps, it connects the Forms Studio server without the skills above.
 
 ## Help
 
