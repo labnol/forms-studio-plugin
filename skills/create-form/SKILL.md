@@ -8,7 +8,7 @@ description: >-
 
 # Create a form
 
-Use the Forms Studio tools. If they are missing or ask for sign-in, ask the user to connect Forms Studio first.
+Use the Forms Studio tools. If they are missing or ask for sign-in, ask the user to connect Forms Studio first. In Claude, a new form can be created before signing in, so do not ask for it in advance.
 
 ## 1. Plan the questions
 
@@ -61,6 +61,8 @@ If the call times out, look it up with `get_creation_status` and the same `reque
 Fix any `warnings` in the result. The exception is `sheet/not-linked`, which an edit cannot fix: tell the user that the Google Sheet could not be linked. If the form has logic, check it as described in the test-form skill.
 
 ## 3. Hand it over
+
+If the result has a `draftKey`, the form is not in an account yet. Follow the `note` in the result: send the key with every call about this form, never show it, and tell the user when the form will be deleted unless they sign in. It has no editor link until then.
 
 Give the user the preview and editor links exactly as returned, list any questions you added or guessed, and say that the form is offline until they ask to publish it.
 

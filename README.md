@@ -37,7 +37,7 @@ The plugin cannot read responses, delete forms, or change a form's theme and ema
 | `edit-form` | Changes, publishes or restores a form |
 | `test-form` | Checks logic and validation with sample answers |
 
-The plugin connects to the Forms Studio server at `https://mcp.forms.studio`. You sign in with your Google account the first time you use it.
+The plugin connects to the Forms Studio server at `https://mcp.forms.studio`. You sign in with your Google account the first time you use it. In Claude on the web, desktop or mobile, you can build a form first and sign in when you publish it.
 
 ## Install
 
