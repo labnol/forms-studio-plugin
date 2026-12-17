@@ -46,4 +46,4 @@ An undo restores the whole form content, including the title and thank-you messa
 
 Finish by telling the user what changed, and give the links as returned.
 
-These tools cannot read responses, delete a form, or change its theme, email notifications, sheet, closing date, response limit or password. Give the Google Sheet link for responses and the editor link for the rest. File uploads, voice notes and signatures are in the user's Google Drive.
+These tools cannot read responses, delete a form, or change its theme, email notifications, sheet, closing date, response limit, password or captcha. Give the Google Sheet link for responses and the editor link for the rest. File uploads, voice notes and signatures are in the user's Google Drive.

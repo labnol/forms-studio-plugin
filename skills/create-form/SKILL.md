@@ -68,4 +68,4 @@ Give the user the preview and editor links exactly as returned, list any questio
 
 If they ask where responses go: answers are saved to their own Google Sheet, which is created when the form is first published. File uploads, voice notes and signatures are saved to their own Google Drive.
 
-Theme, email notifications, a closing date, a response limit and a password are set in the editor, so point there if the user asks for them.
+Theme, email notifications, a closing date, a response limit, a password and a captcha are set in the editor, so point there if the user asks for them.
